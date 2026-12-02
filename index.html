@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MD 表格閱讀器 — 一撳即下載</title>
+<style>
+:root{--bg:#0f1115;--card:#171a21;--ink:#e8ecf2;--dim:#9aa4b2;--line:#252a33;--acc:#4FC3F7;--green:#2ea043}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 "Segoe UI","Microsoft JhengHei",system-ui,sans-serif}
+.wrap{max-width:820px;margin:0 auto;padding:40px 20px 80px}
+h1{font-size:32px;margin:0 0 6px}
+.sub{color:var(--dim);margin:0 0 28px}
+.banner{background:#1b2430;border:1px solid #2b3a4a;border-left:4px solid var(--acc);padding:14px 16px;border-radius:8px;margin:0 0 28px;font-size:15px}
+.btn{display:block;text-decoration:none;background:var(--green);color:#fff;border-radius:10px;padding:18px 22px;margin:14px 0;font-size:19px;font-weight:700;border:2px solid transparent;transition:.15s}
+.btn:hover{filter:brightness(1.12);border-color:#fff}
+.btn small{display:block;font-weight:400;font-size:14px;opacity:.9;margin-top:4px}
+.btn.alt{background:#21262d;border:1px solid var(--line);color:var(--ink);font-size:16px;padding:14px 18px}
+.btn.alt:hover{background:#2b313a}
+.btn.blue{background:#1f6feb}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:18px 20px;margin:22px 0}
+.card h2{font-size:17px;margin:0 0 10px;color:var(--acc)}
+table{width:100%;border-collapse:collapse;margin:14px 0;font-size:15px}
+th,td{border-bottom:1px solid var(--line);padding:9px 8px;text-align:left;vertical-align:top}
+th{color:var(--dim);font-weight:600}
+ol{padding-left:22px} ol li{margin:6px 0}
+code{background:#0b0e13;border:1px solid var(--line);padding:1px 6px;border-radius:4px;font-size:14px}
+img.shot{width:100%;border-radius:8px;border:1px solid var(--line);margin:10px 0}
+footer{color:var(--dim);font-size:14px;border-top:1px solid var(--line);padding-top:18px;margin-top:36px}
+a{color:var(--acc)}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<h1>MD 表格閱讀器</h1>
+<p class="sub">把 Markdown 檔入面的表格，睇成 Excel / Notion 咁——篩選、凍結標題、卡片檢視、深色模式。</p>
+
+<div class="banner">
+<strong>唔需要 GitHub 帳號，唔需要識 Git。</strong><br>
+下面每個綠色按鈕都是<strong>直接下載連結</strong>，撳一下即開始下載檔案。
+</div>
+
+<a class="btn" href="https://github.com/Shinemind-ops/md-table-reader/releases/download/v5.0.1/md-table-reader.html">
+⬇️ 下載單檔 HTML 版（推薦 · 免安裝 · 68 KB）
+<small>檔案：md-table-reader.html ｜ 68 KB ｜ 雙擊用瀏覽器打開即用，零安裝、零依賴</small>
+</a>
+
+<a class="btn blue" href="https://github.com/Shinemind-ops/md-table-reader/releases/download/v5.0.1/MD-Table-Reader-Portable-5.0.1.exe">
+⬇️ 下載 Portable 版（.exe · 68 MB · 圖片自動顯示）
+<small>檔案：MD-Table-Reader-Portable-5.0.1.exe ｜ 71,261,680 bytes ｜ 免安裝，雙擊即開；同資料夾的圖片會自動顯示</small>
+</a>
+
+<a class="btn alt" href="https://shinemind-ops.github.io/md-table-reader/md-table-reader.html">
+唔想下載？直接喺瀏覽器開（線上看表格）
+</a>
+
+<div class="card">
+<h2>每條連結拿到什麼</h2>
+<table>
+<tr><th>連結</th><th>你會拿到</th><th>適合誰</th></tr>
+<tr><td>單檔 HTML 版</td><td>一個 <code>.html</code> 檔案（68 KB）</td><td>只想睇表格、唔想裝嘢。<strong>雙擊即用</strong>；要顯示相對路徑的圖片時，用頁面上的 📁 揀資料夾</td></tr>
+<tr><td>Portable 版（.exe）</td><td>一個 <code>.exe</code> 檔案（68 MB），免安裝</td><td>成日睇 md、想圖片自動顯示、想更穩定</td></tr>
+</table>
+</div>
+
+<div class="card">
+<h2>怎麼用（三個動作）</h2>
+<ol>
+<li>撳上面的綠色按鈕 → 瀏覽器開始下載</li>
+<li>HTML 版：雙擊 <code>md-table-reader.html</code> → 用瀏覽器打開 → 拖入你的 <code>.md</code> 檔</li>
+<li>Portable 版：雙擊 <code>.exe</code> → 直接選檔開啟</li>
+</ol>
+<p style="color:var(--dim);font-size:14px">⚠️ 常見誤會：唔好喺 GitHub 的檔案頁面直接撳 <code>md-table-reader.html</code> 睇原始碼——要撳上面呢個「下載」連結，或者喺檔案頁撳右上角「Download raw file」。</p>
+</div>
+
+<div class="card">
+<h2>主要功能</h2>
+<table>
+<tr><td>🔍 篩選</td><td>Notion 式多條件篩選，任一欄都可以</td></tr>
+<tr><td>📌 凍結標題列</td><td>向下捲都知自己睇緊邊一欄</td></tr>
+<tr><td>🃏 卡片檢視</td><td>撳任何一行彈出完整卡片（包括隱藏欄）</td></tr>
+<tr><td>🔄 唔使 F5 更新</td><td>改完 md 檔，撳一下就見新內容，篩選同捲動位置保留</td></tr>
+<tr><td>🌙 深色／淺色</td><td>記住你的選擇</td></tr>
+<tr><td>🖼 圖片顯示</td><td>Portable 版自動讀同資料夾的圖；HTML 版用 📁 揀資料夾</td></tr>
+</table>
+<img class="shot" src="docs/screenshot-v5.png" alt="MD 表格閱讀器畫面">
+</div>
+
+<footer>
+<p>最新版本 <strong>v5.0.1</strong>｜授權見 <a href="https://github.com/Shinemind-ops/md-table-reader/blob/main/LICENSE">LICENSE</a>
+｜原始碼：<a href="https://github.com/Shinemind-ops/md-table-reader">github.com/Shinemind-ops/md-table-reader</a></p>
+<p>全部版本：<a href="https://github.com/Shinemind-ops/md-table-reader/releases">Releases 頁</a></p>
+</footer>
+
+</div>
+</body>
+</html>

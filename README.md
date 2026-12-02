@@ -1,5 +1,19 @@
 # 📊 MD Table Reader
 
+## 📥 下載（中文說明 · 唔使識編程、唔使登入 GitHub）
+
+| 想要什麼 | 一撳即下載 | 大小 | 這條連結拿到什麼 |
+|---|---|---|---|
+| **單檔 HTML 版** ⭐ | **[⬇️ md-table-reader.html](https://github.com/Shinemind-ops/md-table-reader/releases/download/v5.0.1/md-table-reader.html)** | 68 KB | 一個 `.html` 檔，雙擊用瀏覽器打開即用，**零安裝、零依賴** |
+| **Portable 版（.exe）** | **[⬇️ MD-Table-Reader-Portable-5.0.1.exe](https://github.com/Shinemind-ops/md-table-reader/releases/download/v5.0.1/MD-Table-Reader-Portable-5.0.1.exe)** | 68 MB | 一個 `.exe`，免安裝雙擊即開；同資料夾的 md 圖片會自動顯示 |
+
+👉 **一頁睇晒、一個掣下載**：https://shinemind-ops.github.io/md-table-reader/
+👉 **唔想下載，直接線上看**：https://shinemind-ops.github.io/md-table-reader/md-table-reader.html
+
+⚠️ 唔好喺檔案頁面直接撳 `md-table-reader.html` 睇原始碼——要撳上面「下載」連結，或喺檔案頁撳右上角 **Download raw file**。
+
+---
+
 > **Read markdown tables with an Excel/Notion-grade experience.**
 > 讀 md 檔案的表格，享受 Excel/Notion 數據庫級的閱讀體驗。
 
